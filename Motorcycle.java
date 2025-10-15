@@ -56,4 +56,8 @@ class Motorcycle extends Vehicle {
     public boolean isHasSidecar() {
         return hasSidecar;
     }
+
+    public Motorcycle() {
+        super();
+    }
 }
