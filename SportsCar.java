@@ -20,6 +20,7 @@ class SportsCar extends Car {
         System.out.println("0-60 mph: " + zeroToSixty + " seconds");
         System.out.println("Turbo: " + (hasTurbo ? "Yes" : "No"));
         System.out.println("Vehicle Type: Sports Car");
+        System.out.println("owner is ibrahim osman");
     }
 
     public void activateTurbo() {
