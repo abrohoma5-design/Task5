@@ -1,4 +1,9 @@
 public class Inheritance {
+    @Override
+    public String toString() {
+        return "Inheritance{}";
+    }
+
     public static void main(String[] args) {
         System.out.println("=== VEHICLE INHERITANCE DEMONSTRATION ===\n");
 
