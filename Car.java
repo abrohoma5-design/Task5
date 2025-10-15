@@ -1,3 +1,5 @@
+import javax.xml.namespace.QName;
+
 class Car extends Vehicle {
 
     private int numberOfDoors;
@@ -11,6 +13,7 @@ class Car extends Vehicle {
         this.numberOfDoors = numberOfDoors;
         this.fuelType = fuelType;
         this.hasSunroof = hasSunroof;
+        this.name = name;
     }
 
     @Override
