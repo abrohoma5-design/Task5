@@ -1,10 +1,11 @@
 class Vehicle {
 
-    
+
     protected String brand;
     protected String model;
     protected int year;
     protected double price;
+    protected float time;
 
     public Vehicle(String brand, String model, int year, double price) {
         this.brand = brand;
